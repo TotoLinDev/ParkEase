@@ -30,6 +30,7 @@ public final class Main {
         for (int i=0;i<tabs.length;i++) {
             final int index = i;
             tabs[i] = button(NAMES[i], () -> show(index));
+            tabs[i].setFocusPainted(false);
             nav.add(tabs[i]);
         }
         top.add(nav);
