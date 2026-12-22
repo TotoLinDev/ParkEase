@@ -26,7 +26,6 @@ public final class Main {
         this.dialogs = dialogs;
         this.lot = lot;
         JPanel top = box(new BorderLayout(), INK, 14);
-        top.add(label("  P / ParkEase     ",23,MINT),BorderLayout.WEST);
         JPanel nav = box(new FlowLayout(FlowLayout.LEFT,4,0),INK,0);
         for (int i=0;i<tabs.length;i++) {
             final int index = i;
