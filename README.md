@@ -6,8 +6,6 @@ A single parking attendant manages 18 shared bays, vehicle arrivals, checkout an
 
 In IntelliJ IDEA, choose File → Open and select the extracted ParkEase directory. Select JDK 21 under File → Project Structure → Project if prompted. Open src/parkease/Main.java and run Main.main(). The same source also works on JDK 17.
 
-For the required Eclipse project hand-in, keep .classpath, .project, .settings and src together. In Eclipse choose File → Import → General → Existing Projects into Workspace. Select the extracted ParkEase folder and finish. Run src/parkease/Main.java as a Java Application. If Eclipse requests a runtime, select an installed JDK 17 or 21 under Java Build Path. The source is UTF-8.
-
 For the packaged build, run `java -jar ParkEase.jar` from this folder. After editing code, run Main in your IDE to use your changes. Only one copy should run at a time.
 
 ## Walkthrough
