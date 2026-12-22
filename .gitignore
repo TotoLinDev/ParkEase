@@ -1,0 +1,10 @@
+out/
+bin/
+*.class
+.DS_Store
+.idea/*
+!.idea/modules.xml
+!.idea/misc.xml
+ParkEaseData/
+parking.csv
+parking.lock
